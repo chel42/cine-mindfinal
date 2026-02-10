@@ -1,0 +1,7 @@
+{
+  "name": "Cine-Mind",
+  "description": "An interactive, AI-powered co-watching platform transforming passive video consumption into active learning using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
